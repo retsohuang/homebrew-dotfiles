@@ -1,9 +1,9 @@
 class Dotfiles < Formula
   desc "Provisioning orchestrator for Retso's dotfiles (sync and bare-machine setup)"
   homepage "https://github.com/retsohuang/homebrew-dotfiles"
-  version "0.8.23"
+  version "0.8.24"
   url "https://github.com/retsohuang/homebrew-dotfiles/releases/download/v#{version}/dotfiles-darwin-arm64.tar.gz"
-  sha256 "88bf5ed8437ac2c5733d12877dfbcc7ef11a237818f040c0ff9bd0b344bf2bc0"
+  sha256 "559af9760be1e3efa9ca2aa5057b4daec56927588d446781944b40b21f591ce3"
 
   def install
     bin.install "dotfiles"
