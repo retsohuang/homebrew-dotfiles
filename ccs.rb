@@ -1,9 +1,9 @@
 class Ccs < Formula
   desc "Multi-provider profile manager for Claude Code (fork sharing ~/.claude/rules)"
   homepage "https://github.com/retsohuang/ccs"
-  url "https://github.com/retsohuang/ccs/archive/refs/tags/v8.11.1-retso.2.tar.gz"
-  version "8.11.1-retso.2"
-  sha256 "241b277c6ebf90f439a85edb907d2e1d3c441613a9c6869d8a2e9c7b2f88c855"
+  url "https://github.com/retsohuang/ccs/archive/refs/tags/v8.11.1-retso.3.tar.gz"
+  version "8.11.1-retso.3"
+  sha256 "829dd13751a9c5fb1fa9c1862188144b0b3d713a0bc2fd1c46ca9137b0f7a874"
   license "MIT"
 
   depends_on "bun" => :build
